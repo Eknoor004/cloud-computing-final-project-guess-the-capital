@@ -1,6 +1,6 @@
 # Guess the Capital
 
-This project recreates the **Introduction to Cloud Computing** final project from the IBM DevOps and Software Engineering Professional Certificate.
+This project is the **Introduction to Cloud Computing** final project from the IBM DevOps and Software Engineering Professional Certificate.
 
 It is a lightweight web app where users guess the capital city of a country from four options.
 
@@ -64,5 +64,4 @@ ibmcloud ce application get --name guess-the-capital
 
 ## Notes
 
-- This repository is intended as a public portfolio reconstruction of the certificate project.
 - Deployment to IBM Cloud requires valid IBM Cloud credentials and configured CLI access.
