@@ -1,0 +1,52 @@
+[
+  {
+    "country": "Canada",
+    "capital": "Ottawa",
+    "options": ["Toronto", "Vancouver", "Ottawa", "Montreal"]
+  },
+  {
+    "country": "France",
+    "capital": "Paris",
+    "options": ["Lyon", "Marseille", "Paris", "Nice"]
+  },
+  {
+    "country": "Germany",
+    "capital": "Berlin",
+    "options": ["Munich", "Berlin", "Frankfurt", "Hamburg"]
+  },
+  {
+    "country": "Japan",
+    "capital": "Tokyo",
+    "options": ["Osaka", "Kyoto", "Nagoya", "Tokyo"]
+  },
+  {
+    "country": "Australia",
+    "capital": "Canberra",
+    "options": ["Sydney", "Melbourne", "Brisbane", "Canberra"]
+  },
+  {
+    "country": "Brazil",
+    "capital": "Brasilia",
+    "options": ["Rio de Janeiro", "Sao Paulo", "Brasilia", "Salvador"]
+  },
+  {
+    "country": "India",
+    "capital": "New Delhi",
+    "options": ["Mumbai", "Bengaluru", "New Delhi", "Kolkata"]
+  },
+  {
+    "country": "Italy",
+    "capital": "Rome",
+    "options": ["Milan", "Naples", "Rome", "Florence"]
+  },
+  {
+    "country": "United Kingdom",
+    "capital": "London",
+    "options": ["Manchester", "Liverpool", "London", "Bristol"]
+  },
+  {
+    "country": "United States",
+    "capital": "Washington, D.C.",
+    "options": ["New York", "Los Angeles", "Chicago", "Washington, D.C."]
+  }
+]
